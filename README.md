@@ -44,7 +44,7 @@ Get the latest Windows installer and Android app from the [Releases](../../relea
 Each release lists the SHA-256 checksum of its files. On Windows you can check a file with:
 
 ```powershell
-Get-FileHash .\DICOMViewer-1.9.5-setup.exe -Algorithm SHA256
+Get-FileHash .\DICOMViewer-<version>-setup.exe -Algorithm SHA256
 ```
 
 ## Feedback
