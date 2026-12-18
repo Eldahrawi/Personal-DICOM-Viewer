@@ -4,7 +4,7 @@
 
 Personal DICOM Viewer is a free DICOM viewer built by a radiologist, for radiologists. Open studies quickly, review them in multiplanar and 3D views, measure what matters, and keep working offline on an ordinary computer.
 
-> **Current version: 1.9.8 (Windows) / 1.9.3 (Android)** — see [Releases](../../releases) to download the Windows installer and the Android app.
+> **Current version: 1.9.9 (Windows) / 1.9.3 (Android)** — see [Releases](../../releases) to download the Windows installer and the Android app.
 
 ## Why radiologists use it
 
