@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/demo.gif" alt="Personal DICOM Viewer demo" width="960"></p>
+
 # Personal DICOM Viewer
 
 **Advanced imaging. No subscription. No license fees.**
