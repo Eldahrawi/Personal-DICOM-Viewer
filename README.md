@@ -28,6 +28,10 @@ Personal DICOM Viewer is a free DICOM viewer built by a radiologist, for radiolo
 
 Get the latest Windows installer and Android app from the [Releases](../../releases) page.
 
+The Windows app is also available on the Microsoft Store:
+
+[![Get it on Microsoft Store](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9PB870MZ8S5P)
+
 ### Windows
 
 1. Download `DICOMViewer-<version>-setup.exe` from the latest release.
